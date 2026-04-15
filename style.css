@@ -1,0 +1,88 @@
+
+body {
+  background: #f4f6f9;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Carousel */
+.carousel-img {
+  height: 75vh;
+  object-fit: cover;
+}
+
+.carousel-caption h2 {
+  font-size: 42px;
+  font-weight: bold;
+}
+
+.carousel-caption p {
+  font-size: 18px;
+}
+
+/* Buttons */
+.btn {
+  border-radius: 25px !important;
+  padding: 8px 18px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* Product Cards */
+.card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  background: #fff;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+/* Product text */
+.card-body h5 {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.card-body p {
+  margin: 5px 0;
+  color: #555;
+}
+
+/* Add to cart button */
+.card button {
+  border-radius: 20px;
+  padding: 6px 15px;
+}
+
+/* Footer */
+.footer {
+  background: #111;
+  color: #ddd;
+}
+
+.footer a {
+  color: #aaa;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: #fff;
+}
