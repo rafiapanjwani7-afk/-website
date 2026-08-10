@@ -1,0 +1,84 @@
+/* ==========================================================================
+   GSAP ANIMATION & LUXURY CUSTOM CURSOR STYLESHEET
+   ========================================================================== */
+
+/* Custom Mouse Cursor Elements */
+.custom-cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 8px;
+  height: 8px;
+  background-color: #38bdf8;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  transition: opacity 0.3s ease;
+}
+
+.custom-cursor-follower {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 36px;
+  height: 36px;
+  border: 2px solid rgba(56, 189, 248, 0.6);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9998;
+  transform: translate(-50%, -50%);
+  background: rgba(56, 189, 248, 0.08);
+  backdrop-filter: blur(2px);
+  box-shadow: 0 0 15px rgba(56, 189, 248, 0.25);
+  transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+/* Cursor Hover State when over buttons / interactive links */
+body.cursor-hover .custom-cursor-follower {
+  width: 55px;
+  height: 55px;
+  background: rgba(37, 99, 235, 0.2);
+  border-color: #2563eb;
+  box-shadow: 0 0 25px rgba(37, 99, 235, 0.4);
+}
+
+body.cursor-hover .custom-cursor-dot {
+  scale: 1.5;
+  background-color: #2563eb;
+}
+
+/* Hide custom cursor on mobile / touch devices for optimal performance */
+@media (max-width: 767px) {
+  .custom-cursor-dot,
+  .custom-cursor-follower {
+    display: none !important;
+  }
+}
+
+/* Hide initial render elements to prevent FOUC */
+.gsap-nav,
+.gsap-hero-title,
+.gsap-hero-lead,
+.gsap-hero-btn,
+.gsap-section-title,
+.filter-btn,
+.product-card-anim {
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+/* Image zoom container fix for hover and scroll transitions */
+.card-img-wrapper {
+  overflow: hidden;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+}
+
+.card-img-wrapper img {
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.card:hover .card-img-wrapper img {
+  transform: scale(1.08);
+}
